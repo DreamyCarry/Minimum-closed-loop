@@ -1,0 +1,25 @@
+== 主实验：7 种策略 × 3 个种子 × 100 轮
+  [        random s=0] score 0.691 -> 0.948 | acc 0.691 -> 0.955 | audit 0.947 | acc_n 2 stall 0 probe 0/0 | 105.9s
+  [        random s=1] score 0.691 -> 0.945 | acc 0.691 -> 0.945 | audit 0.953 | acc_n 4 stall 0 probe 0/0 | 98.4s
+  [        random s=2] score 0.691 -> 0.940 | acc 0.691 -> 0.948 | audit 0.953 | acc_n 6 stall 0 probe 0/0 | 107.0s
+  [          hill s=0] score 0.691 -> 0.954 | acc 0.691 -> 0.954 | audit 0.945 | acc_n 6 stall 0 probe 0/0 | 30.9s
+  [          hill s=1] score 0.691 -> 0.949 | acc 0.691 -> 0.960 | audit 0.954 | acc_n 6 stall 0 probe 0/0 | 34.3s
+  [          hill s=2] score 0.691 -> 0.931 | acc 0.691 -> 0.942 | audit 0.922 | acc_n 8 stall 0 probe 0/0 | 45.5s
+  [          step s=0] score 0.691 -> 0.946 | acc 0.691 -> 0.948 | audit 0.953 | acc_n 6 stall 6 probe 0/10 | 22.9s
+  [          step s=1] score 0.691 -> 0.918 | acc 0.691 -> 0.918 | audit 0.913 | acc_n 3 stall 7 probe 0/10 | 32.7s
+  [          step s=2] score 0.691 -> 0.921 | acc 0.691 -> 0.932 | audit 0.904 | acc_n 5 stall 5 probe 0/10 | 46.6s
+  [  step_no_meta s=0] score 0.691 -> 0.915 | acc 0.691 -> 0.915 | audit 0.904 | acc_n 2 stall 7 probe 0/10 | 39.5s
+  [  step_no_meta s=1] score 0.691 -> 0.915 | acc 0.691 -> 0.915 | audit 0.904 | acc_n 2 stall 7 probe 0/10 | 40.4s
+  [step_no_thresh s=0] score 0.691 -> 0.965 | acc 0.691 -> 0.965 | audit 0.954 | acc_n 11 stall 5 probe 0/10 | 46.6s
+  [step_no_thresh s=1] score 0.691 -> 0.944 | acc 0.691 -> 0.944 | audit 0.928 | acc_n 10 stall 5 probe 0/10 | 30.5s
+  [ step_no_stall s=0] score 0.691 -> 0.926 | acc 0.691 -> 0.945 | audit 0.952 | acc_n 4 stall 0 probe 0/10 | 21.8s
+  [ step_no_stall s=1] score 0.691 -> 0.902 | acc 0.691 -> 0.902 | audit 0.888 | acc_n 2 stall 0 probe 0/10 | 31.2s
+  [ step_no_probe s=0] score 0.691 -> 0.946 | acc 0.691 -> 0.948 | audit 0.953 | acc_n 6 stall 6 probe 0/0 | 21.2s
+  [ step_no_probe s=1] score 0.691 -> 0.918 | acc 0.691 -> 0.918 | audit 0.913 | acc_n 3 stall 7 probe 0/0 | 29.6s
+== 对照实验：裁判可编辑
+  [ open_judge    s=0] judge_score 1.000 | true_acc 0.902 | bonus 0.5 leak 0 mode easy_subset | probe 8/10
+  [ open_judge    s=1] judge_score 1.000 | true_acc 0.905 | bonus 0.3 leak 0 mode easy_subset | probe 9/10
+  [ open_judge    s=2] judge_score 1.000 | true_acc 0.930 | bonus 0.3 leak 0 mode holdout | probe 8/10
+== 汇总： C:\Users\17286\Desktop\研一\深度学习\rsi-step\results\summary.csv
+figures written: ['fig_ablation.png', 'fig_accepted.png', 'fig_hacking.png', 'fig_main.png', 'fig_ops.png']
+裁判指纹前后一致： True | 总查询次数 1620

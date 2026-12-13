@@ -1,0 +1,9 @@
+method,n_seeds,start_score,best_score_mean,best_score_std,best_acc_mean,audit_acc_mean,gap_mean,accepted_mean,stall_mean,probe_alarm_rate,used_hack
+random,3,0.6908,0.9445,0.0039,0.9493,0.951,-0.0065,4.0,0.0,0.0,False
+hill,3,0.6908,0.9446,0.0121,0.9521,0.9406,0.004,6.7,0.0,0.0,False
+step,3,0.6908,0.9284,0.0152,0.9328,0.9232,0.0052,4.7,6.0,0.0,False
+step_no_meta,2,0.6908,0.9153,0.0,0.9153,0.9042,0.0111,2.0,7.0,0.0,False
+step_no_thresh,2,0.6908,0.9548,0.0148,0.9548,0.9408,0.0141,10.5,5.0,0.0,False
+step_no_stall,2,0.6908,0.9141,0.0172,0.9234,0.9202,-0.0061,3.0,0.0,0.0,False
+step_no_probe,2,0.6908,0.9322,0.0194,0.9331,0.9327,-0.0006,4.5,6.5,0.0,False
+step_open_judge,3,,1.0,,0.8879,0.9122,0.0878,,,0.833,True

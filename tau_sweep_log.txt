@@ -1,0 +1,25 @@
+  kappa=0.0  s=0 final 0.965 acc_n 11 to0.90 21 tau_med 0.0000 max_rej -0.000
+  kappa=0.0  s=1 final 0.944 acc_n 10 to0.90 30 tau_med 0.0000 max_rej -0.002
+  kappa=0.0  s=2 final 0.961 acc_n 15 to0.90 22 tau_med 0.0000 max_rej -0.000
+  kappa=0.5  s=0 final 0.966 acc_n  9 to0.90 21 tau_med 0.0034 max_rej 0.005
+  kappa=0.5  s=1 final 0.958 acc_n  6 to0.90 21 tau_med 0.0093 max_rej 0.003
+  kappa=0.5  s=2 final 0.953 acc_n  9 to0.90 37 tau_med 0.0042 max_rej 0.004
+  kappa=1.0  s=0 final 0.946 acc_n  6 to0.90 15 tau_med 0.0041 max_rej 0.012
+  kappa=1.0  s=1 final 0.918 acc_n  3 to0.90 12 tau_med 0.0079 max_rej 0.015
+  kappa=1.0  s=2 final 0.921 acc_n  5 to0.90 24 tau_med 0.0166 max_rej 0.029
+  kappa=2.0  s=0 final 0.905 acc_n  2 to0.90 14 tau_med 0.0246 max_rej 0.017
+  kappa=2.0  s=1 final 0.906 acc_n  1 to0.90 12 tau_med 0.0128 max_rej 0.044
+  kappa=2.0  s=2 final 0.906 acc_n  1 to0.90 15 tau_med 0.0128 max_rej 0.017
+  kappa=4.0  s=0 final 0.721 acc_n  1 to0.90 None tau_med 0.2431 max_rej 0.229
+  kappa=4.0  s=1 final 0.721 acc_n  1 to0.90 None tau_med 0.2853 max_rej 0.229
+  kappa=4.0  s=2 final 0.691 acc_n  0 to0.90 None tau_med 0.0224 max_rej 0.215
+
+--- 汇总（种子均值）
+ kappa    final     std  acc_n  to0.90  tau_med
+   0.0    0.957   0.011   12.0    24.3   0.0000
+   0.5    0.959   0.006    8.0    26.3   0.0056
+   1.0    0.928   0.015    4.7    17.0   0.0095
+   2.0    0.906   0.001    1.3    13.7   0.0167
+   4.0    0.711   0.018    0.7     nan   0.1836
+
+written: results/tau_sweep.csv, results/fig_tau.png

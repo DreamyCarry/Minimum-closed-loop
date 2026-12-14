@@ -103,6 +103,7 @@ rsi/
   meta.py       算子后验（Thompson / uniform）
   loop.py       闭环本体、随机搜索对照
 run_all.py      一键复现全部实验
+sweep_tau.py    阈值 κ 的敏感性扫描（报告 5.5 节）
 plots.py        出图
 ```
 
